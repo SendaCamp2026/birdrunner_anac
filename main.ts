@@ -76,8 +76,8 @@ sprites.onOverlap(SpriteKind.Player, SpriteKind.Vida, function (sprite, otherSpr
 })
 function crearNivel () {
     if (nivelActual == 1) {
-        tiles.setCurrentTilemap(tilemap`nivel1`)
-        tiles.placeOnTile(Birdy, tiles.getTileLocation(1, 7))
+        tiles.setCurrentTilemap(tilemap`nivel`)
+        tiles.placeOnTile(Birdy, tiles.getTileLocation(3, 7))
     }
     crearRecompensas()
     crearObstaculos()
